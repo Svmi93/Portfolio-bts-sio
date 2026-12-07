@@ -2,7 +2,8 @@
 
 Portfolio professionnel réalisé dans le cadre du **BTS SIO option SISR** (Solutions d'Infrastructure, Systèmes et Réseaux) à **NEXA Digital School** pour l'épreuve E5 (module U5).
 
-- **Adresse du site :** `https://<mon-pseudo-github>.github.io` *(à compléter après publication)*
+- **Adresse du site :** [https://svmi93.github.io/Portfolio-bts-sio/](https://svmi93.github.io/Portfolio-bts-sio/)
+- **Dépôt GitHub :** [https://github.com/Svmi93/Portfolio-bts-sio](https://github.com/Svmi93/Portfolio-bts-sio)
 
 ## Contenu du projet
 
