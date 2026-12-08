@@ -544,6 +544,10 @@ a:hover {
   margin-top: 16px;
 }
 
+.marge-haut-grande {
+  margin-top: 38px;
+}
+
 /* ===== Parcours (timeline + grilles) ===== */
 .timeline {
   border-left: 2px solid var(--ligne-timeline);

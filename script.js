@@ -31,9 +31,9 @@ function afficherOnglet(id) {
     }
   });
 
-  // Recalcule l'échelle de la miniature quand on revient sur l'accueil
-  if (id === "accueil" && typeof ajusterMiniaturePokedex === "function") {
-    ajusterMiniaturePokedex();
+  // Recalcule l'échelle des miniatures dès qu'un onglet qui en contient s'affiche
+  if (typeof ajusterMiniaturesProjets === "function") {
+    requestAnimationFrame(ajusterMiniaturesProjets);
   }
 
   // Remonte en haut de la page (pratique surtout sur téléphone)
@@ -156,24 +156,25 @@ if (boutonTheme) {
 }
 
 // =====================================================================
-// 4. MISE À L'ÉCHELLE DE LA MINIATURE POKÉDEX (effet capture nette 16:10)
+// 4. MISE À L'ÉCHELLE DES MINIATURES PROJETS (effet capture nette 16:10)
 // =====================================================================
-const boiteApercuPokedex = document.getElementById("boite-apercu-pokedex");
-const miniaturePokedex = document.getElementById("miniature-pokedex");
-
-function ajusterMiniaturePokedex() {
-  if (!boiteApercuPokedex || !miniaturePokedex) return;
-  const largeurBoite = boiteApercuPokedex.clientWidth;
-  if (largeurBoite > 0) {
-    const echelle = largeurBoite / 1280;
-    miniaturePokedex.style.transform = `scale(${echelle})`;
-  }
+function ajusterMiniaturesProjets() {
+  const boites = document.querySelectorAll(".apercu-lien");
+  boites.forEach(function (boite) {
+    const miniature = boite.querySelector(".miniature-iframe");
+    if (!miniature) return;
+    const largeurBoite = boite.clientWidth;
+    if (largeurBoite > 0) {
+      const echelle = largeurBoite / 1280;
+      miniature.style.transform = `scale(${echelle})`;
+    }
+  });
 }
 
-window.addEventListener("resize", ajusterMiniaturePokedex);
+window.addEventListener("resize", ajusterMiniaturesProjets);
 
-// Au chargement de la page : on initialise le thème, la veille, l'onglet Accueil et la miniature
+// Au chargement de la page : on initialise le thème, la veille, l'onglet Accueil et les miniatures
 initialiserTheme();
 afficherVeille();
 afficherOnglet("accueil");
-ajusterMiniaturePokedex();
+ajusterMiniaturesProjets();

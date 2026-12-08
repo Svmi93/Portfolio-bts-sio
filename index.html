@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <!-- Lien vers la feuille de style -->
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -68,6 +68,7 @@
         </p>
         <div class="hero-actions">
           <button type="button" class="bouton" data-aller-onglet="cv">Consulter mon CV</button>
+          <button type="button" class="bouton bouton-secondaire" data-aller-onglet="parcours">Parcours &amp; projets</button>
           <button type="button" class="bouton bouton-secondaire" data-aller-onglet="contact">Me contacter</button>
         </div>
       </div>
@@ -90,47 +91,6 @@
           <p>Disponible immédiatement pour rejoindre une équipe IT en support, infrastructure ou cybersécurité.</p>
         </article>
       </div>
-
-      <!-- Carte projet intégrée : Pokédex -->
-      <article class="carte carte-projet">
-        <a class="apercu-lien" id="boite-apercu-pokedex" href="https://svmi93.github.io/Pokedex/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir le projet Pokédex en ligne">
-          <iframe
-            id="miniature-pokedex"
-            class="miniature-iframe"
-            src="https://svmi93.github.io/Pokedex/"
-            title="Aperçu du projet Pokédex React"
-            scrolling="no"
-            tabindex="-1"
-            loading="lazy">
-          </iframe>
-          <span class="apercu-voile">
-            <span>Voir le projet &nearr;</span>
-          </span>
-        </a>
-
-        <div class="projet-contenu">
-          <span class="etiquette">Projet personnel</span>
-          <h2 class="titre-vitrine">Pokédex React &amp; PokéAPI</h2>
-          <p class="intro-section">
-            Application web réalisée avec <strong>React</strong> et l'API REST <strong>PokéAPI</strong> :
-            recherche de Pokémon, fiches détaillées et gestion d'une équipe personnalisée.
-          </p>
-          <div class="liste-tags">
-            <span class="tag">React</span>
-            <span class="tag">React Router</span>
-            <span class="tag">Axios</span>
-            <span class="tag">PokéAPI</span>
-          </div>
-          <div class="actions-projet marge-haut">
-            <a class="bouton" href="https://svmi93.github.io/Pokedex/" target="_blank" rel="noopener noreferrer">
-              Voir la démo &nearr;
-            </a>
-            <a class="bouton bouton-contour" href="https://github.com/Svmi93/Pokedex" target="_blank" rel="noopener noreferrer">
-              Code GitHub
-            </a>
-          </div>
-        </div>
-      </article>
     </section>
 
     <!-- ===== ONGLET CV ===== -->
@@ -228,17 +188,90 @@
         </article>
       </div>
 
-      <article class="carte marge-haut">
-        <h3>Projets d'étude réalisés</h3>
-        <ul class="liste-propre">
-          <li>
-            <strong>Pokédex interactif (React, Axios, PokéAPI) :</strong> exploration des Pokémon, fiches détaillées et gestion d'équipe —
-            <a href="https://svmi93.github.io/Pokedex/" target="_blank" rel="noopener noreferrer">Voir la démo en ligne &nearr;</a>
-          </li>
-          <li>
-            <strong>To-Do List (HTML, CSS, JavaScript) :</strong> application de gestion de tâches réalisée en projet d'étude.
-          </li>
-        </ul>
+      <div class="entete-section marge-haut-grande">
+        <span class="etiquette">Réalisations personnelles</span>
+        <h2>Mes projets d'étude</h2>
+        <p class="intro-section">Aperçu de mes applications web réalisées en formation et hébergées sur GitHub Pages.</p>
+      </div>
+
+      <!-- Carte projet intégrée 1 : Pokédex -->
+      <article class="carte carte-projet">
+        <a class="apercu-lien" href="https://svmi93.github.io/Pokedex/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir le projet Pokédex en ligne">
+          <iframe
+            class="miniature-iframe"
+            src="https://svmi93.github.io/Pokedex/"
+            title="Aperçu du projet Pokédex React"
+            scrolling="no"
+            tabindex="-1"
+            loading="lazy">
+          </iframe>
+          <span class="apercu-voile">
+            <span>Voir le projet &nearr;</span>
+          </span>
+        </a>
+
+        <div class="projet-contenu">
+          <span class="etiquette">Projet d'étude</span>
+          <h3 class="titre-vitrine">Pokédex React &amp; PokéAPI</h3>
+          <p class="intro-section">
+            Application web réalisée avec <strong>React</strong> et l'API REST <strong>PokéAPI</strong> :
+            recherche de Pokémon, fiches détaillées et gestion d'une équipe personnalisée.
+          </p>
+          <div class="liste-tags">
+            <span class="tag">React</span>
+            <span class="tag">React Router</span>
+            <span class="tag">Axios</span>
+            <span class="tag">PokéAPI</span>
+          </div>
+          <div class="actions-projet marge-haut">
+            <a class="bouton" href="https://svmi93.github.io/Pokedex/" target="_blank" rel="noopener noreferrer">
+              Voir la démo &nearr;
+            </a>
+            <a class="bouton bouton-contour" href="https://github.com/Svmi93/Pokedex" target="_blank" rel="noopener noreferrer">
+              Code GitHub
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Carte projet intégrée 2 : TaskFlow (To-Do List) -->
+      <article class="carte carte-projet">
+        <a class="apercu-lien" href="https://svmi93.github.io/To-Do-List/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir le projet TaskFlow To-Do List en ligne">
+          <iframe
+            class="miniature-iframe"
+            src="https://svmi93.github.io/To-Do-List/"
+            title="Aperçu du projet TaskFlow — Gestionnaire de tâches"
+            scrolling="no"
+            tabindex="-1"
+            loading="lazy">
+          </iframe>
+          <span class="apercu-voile">
+            <span>Voir le projet &nearr;</span>
+          </span>
+        </a>
+
+        <div class="projet-contenu">
+          <span class="etiquette">Projet d'étude</span>
+          <h3 class="titre-vitrine">TaskFlow — Gestionnaire de tâches</h3>
+          <p class="intro-section">
+            Application complète de gestion de tâches en <strong>HTML, CSS et JavaScript</strong> :
+            vues Liste et Kanban, glisser-déposer, sous-tâches, minuteur Pomodoro, raccourcis clavier et import/export JSON/CSV.
+          </p>
+          <div class="liste-tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">LocalStorage</span>
+          </div>
+          <div class="actions-projet marge-haut">
+            <a class="bouton" href="https://svmi93.github.io/To-Do-List/" target="_blank" rel="noopener noreferrer">
+              Voir la démo &nearr;
+            </a>
+            <a class="bouton bouton-contour" href="https://github.com/Svmi93/To-Do-List" target="_blank" rel="noopener noreferrer">
+              Code GitHub
+            </a>
+          </div>
+        </div>
       </article>
     </section>
 
@@ -491,6 +524,6 @@
   </footer>
 
   <!-- Le script est chargé à la fin, quand toute la page existe -->
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
