@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <!-- Lien vers la feuille de style -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -91,58 +91,43 @@
         </article>
       </div>
 
-      <!-- Vitrine interactive du projet Pokédex -->
-      <article class="carte projet-vitrine">
-        <div class="carte-entete">
-          <div>
-            <span class="etiquette">Projet personnel · Démo interactive</span>
-            <h2 class="titre-vitrine">Pokédex React &amp; PokéAPI</h2>
+      <!-- Carte projet intégrée : Pokédex -->
+      <article class="carte carte-projet">
+        <a class="apercu-lien" id="boite-apercu-pokedex" href="https://svmi93.github.io/Pokedex/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir le projet Pokédex en ligne">
+          <iframe
+            id="miniature-pokedex"
+            class="miniature-iframe"
+            src="https://svmi93.github.io/Pokedex/"
+            title="Aperçu du projet Pokédex React"
+            scrolling="no"
+            tabindex="-1"
+            loading="lazy">
+          </iframe>
+          <span class="apercu-voile">
+            <span>Voir le projet &nearr;</span>
+          </span>
+        </a>
+
+        <div class="projet-contenu">
+          <span class="etiquette">Projet personnel</span>
+          <h2 class="titre-vitrine">Pokédex React &amp; PokéAPI</h2>
+          <p class="intro-section">
+            Application web réalisée avec <strong>React</strong> et l'API REST <strong>PokéAPI</strong> :
+            recherche de Pokémon, fiches détaillées et gestion d'une équipe personnalisée.
+          </p>
+          <div class="liste-tags">
+            <span class="tag">React</span>
+            <span class="tag">React Router</span>
+            <span class="tag">Axios</span>
+            <span class="tag">PokéAPI</span>
           </div>
-          <div class="actions-projet">
+          <div class="actions-projet marge-haut">
             <a class="bouton" href="https://svmi93.github.io/Pokedex/" target="_blank" rel="noopener noreferrer">
-              Ouvrir en plein écran &nearr;
+              Voir la démo &nearr;
             </a>
             <a class="bouton bouton-contour" href="https://github.com/Svmi93/Pokedex" target="_blank" rel="noopener noreferrer">
               Code GitHub
             </a>
-          </div>
-        </div>
-
-        <p class="intro-section">
-          Application web développée avec <strong>React</strong> et l'API REST <strong>PokéAPI</strong> :
-          exploration des Pokémon, fiches détaillées et création d'une équipe personnalisée.
-          Testez directement l'application dans l'aperçu interactif ci-dessous :
-        </p>
-
-        <div class="liste-tags">
-          <span class="tag">React</span>
-          <span class="tag">React Router</span>
-          <span class="tag">Axios</span>
-          <span class="tag">PokéAPI (REST)</span>
-          <span class="tag">GitHub Pages</span>
-        </div>
-
-        <div class="fenetre-apercu">
-          <div class="barre-apercu">
-            <div class="points-fenetre" aria-hidden="true">
-              <span></span><span></span><span></span>
-            </div>
-            <span class="url-apercu">svmi93.github.io/Pokedex</span>
-            <div class="controles-apercu">
-              <button type="button" id="btn-vue-bureau" class="btn-apercu actif" aria-pressed="true">Bureau</button>
-              <button type="button" id="btn-vue-mobile" class="btn-apercu" aria-pressed="false">Mobile</button>
-              <button type="button" id="btn-recharger-pokedex" class="btn-apercu" title="Recharger l'aperçu">Recharger</button>
-            </div>
-          </div>
-
-          <div id="zone-iframe-pokedex" class="zone-iframe">
-            <iframe
-              id="iframe-pokedex"
-              class="iframe-pokedex"
-              src="https://svmi93.github.io/Pokedex/"
-              title="Aperçu interactif du projet Pokédex React"
-              loading="lazy">
-            </iframe>
           </div>
         </div>
       </article>
@@ -506,6 +491,6 @@
   </footer>
 
   <!-- Le script est chargé à la fin, quand toute la page existe -->
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
