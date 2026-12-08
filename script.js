@@ -150,6 +150,43 @@ if (boutonTheme) {
   });
 }
 
+// =====================================================================
+// 4. APERÇU INTERACTIF DU PROJET POKÉDEX (Bureau / Mobile / Recharger)
+// =====================================================================
+const zoneIframePokedex = document.getElementById("zone-iframe-pokedex");
+const iframePokedex = document.getElementById("iframe-pokedex");
+const btnVueBureau = document.getElementById("btn-vue-bureau");
+const btnVueMobile = document.getElementById("btn-vue-mobile");
+const btnRechargerPokedex = document.getElementById("btn-recharger-pokedex");
+
+function changerVuePokedex(mode) {
+  if (!zoneIframePokedex || !btnVueBureau || !btnVueMobile) return;
+  const estMobile = mode === "mobile";
+  zoneIframePokedex.classList.toggle("mode-mobile", estMobile);
+  btnVueBureau.classList.toggle("actif", !estMobile);
+  btnVueMobile.classList.toggle("actif", estMobile);
+  btnVueBureau.setAttribute("aria-pressed", String(!estMobile));
+  btnVueMobile.setAttribute("aria-pressed", String(estMobile));
+}
+
+if (btnVueBureau) {
+  btnVueBureau.addEventListener("click", function () {
+    changerVuePokedex("bureau");
+  });
+}
+
+if (btnVueMobile) {
+  btnVueMobile.addEventListener("click", function () {
+    changerVuePokedex("mobile");
+  });
+}
+
+if (btnRechargerPokedex && iframePokedex) {
+  btnRechargerPokedex.addEventListener("click", function () {
+    iframePokedex.src = iframePokedex.src;
+  });
+}
+
 // Au chargement de la page : on initialise le thème, la veille et l'onglet Accueil
 initialiserTheme();
 afficherVeille();

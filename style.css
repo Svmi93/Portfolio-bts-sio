@@ -746,6 +746,153 @@ footer p {
   box-shadow: var(--ombre-douce);
 }
 
+/* ===== Vitrine interactive de projet (Pokédex) ===== */
+.projet-vitrine {
+  margin-top: 26px;
+  border-top: 3px solid var(--couleur-accent);
+}
+
+.titre-vitrine {
+  font-size: 1.5rem;
+  margin: 4px 0 0;
+}
+
+.actions-projet {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.bouton-contour {
+  background: transparent;
+  color: var(--couleur-accent);
+  border: 1px solid var(--bordure-accent);
+}
+
+.bouton-contour:hover {
+  background: var(--couleur-accent-doux);
+  color: var(--couleur-accent-texte);
+  filter: none;
+  box-shadow: none;
+}
+
+.fenetre-apercu {
+  margin-top: 20px;
+  border: 1px solid var(--bordure);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--fond-page);
+  box-shadow: var(--ombre-douce);
+}
+
+.barre-apercu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--entete-tableau);
+  border-bottom: 1px solid rgba(196, 181, 253, 0.2);
+}
+
+.points-fenetre {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.points-fenetre span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(196, 181, 253, 0.45);
+}
+
+.points-fenetre span:first-child {
+  background: #f472b6;
+}
+
+.points-fenetre span:nth-child(2) {
+  background: #c084fc;
+}
+
+.points-fenetre span:nth-child(3) {
+  background: #34d399;
+}
+
+.url-apercu {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #e9d5ff;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.controles-apercu {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.btn-apercu {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(196, 181, 253, 0.25);
+  color: #e9d5ff;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-apercu:hover {
+  background: rgba(196, 181, 253, 0.22);
+}
+
+.btn-apercu.actif {
+  background: var(--couleur-accent);
+  border-color: var(--couleur-accent);
+  color: white;
+}
+
+.btn-apercu:focus-visible {
+  outline: 2px solid var(--couleur-accent-clair);
+  outline-offset: 2px;
+}
+
+.zone-iframe {
+  display: flex;
+  justify-content: center;
+  background: var(--fond-page);
+  transition: padding 0.25s ease;
+}
+
+.iframe-pokedex {
+  width: 100%;
+  height: 540px;
+  border: 0;
+  display: block;
+  background: white;
+  transition: width 0.25s ease, border-radius 0.25s ease;
+}
+
+/* Mode aperçu téléphone centré */
+.zone-iframe.mode-mobile {
+  padding: 18px 12px;
+  background: var(--fond-survol);
+}
+
+.zone-iframe.mode-mobile .iframe-pokedex {
+  width: 390px;
+  max-width: 100%;
+  height: 600px;
+  border-radius: 18px;
+  border: 6px solid var(--entete-tableau);
+  box-shadow: var(--ombre-survol);
+}
+
 /* ===== Affichage sur tablette et téléphone (media queries) ===== */
 @media (max-width: 920px) {
   .header-interne {
@@ -801,6 +948,14 @@ footer p {
   .timeline-item::before {
     left: -28px;
   }
+
+  .iframe-pokedex {
+    height: 450px;
+  }
+
+  .url-apercu {
+    display: none;
+  }
 }
 
 /* Respecte les utilisateurs qui préfèrent réduire les animations */
@@ -817,7 +972,9 @@ footer p {
   .bouton,
   .bouton-theme,
   .carte-point,
-  .carte-contact {
+  .carte-contact,
+  .zone-iframe,
+  .iframe-pokedex {
     transition: none;
   }
 }
