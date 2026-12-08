@@ -12,7 +12,7 @@ Portfolio professionnel réalisé dans le cadre du **BTS SIO option SISR** (Solu
 | `index.html` | Structure et contenu des 8 onglets du portfolio (Accueil, CV, Parcours, Stages, E5, E6, Veille, Contact) |
 | `style.css` | Mise en forme : palette violette (mode jour et mode nuit), cartes, timeline, tableau responsive et adaptation mobile |
 | `script.js` | Navigation entre les onglets, génération dynamique de la veille technologique et gestion du mode nuit (`localStorage`) |
-| `cv.pdf` | Mon CV au format PDF, ouvert dans un nouvel onglet depuis la section CV |
+| `CV ALTERNANCE BELHADJI SAMI.pdf` | Mon CV au format PDF, ouvert dans un nouvel onglet depuis la section CV |
 | `images/` | Captures d'écran servant de preuves (accueil, réalisations E5, Google Alerts) |
 
 ## Fonctionnement du menu par onglets
