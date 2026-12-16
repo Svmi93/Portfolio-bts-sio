@@ -134,15 +134,13 @@ function appliquerTheme(theme) {
   }
 }
 
-// Au chargement : récupère le choix enregistré (ou la préférence du système)
+// Au chargement : récupère le choix enregistré (Mode nuit Aurora par défaut)
 function initialiserTheme() {
   const themeEnregistre = localStorage.getItem("themePortfolio");
-  if (themeEnregistre === "sombre" || themeEnregistre === "clair") {
-    appliquerTheme(themeEnregistre);
-  } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
-    appliquerTheme("sombre");
-  } else {
+  if (themeEnregistre === "clair") {
     appliquerTheme("clair");
+  } else {
+    appliquerTheme("sombre");
   }
 }
 
