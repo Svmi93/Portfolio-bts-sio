@@ -101,13 +101,13 @@ header {
 }
 
 .header-interne {
-  max-width: 1080px;
+  max-width: 1160px;
   margin: 0 auto;
-  padding: 14px 24px;
+  padding: 14px 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
 }
 
 .header-haut {
@@ -158,9 +158,9 @@ nav {
   border: 1px solid transparent;
   color: #ddd6fe;
   font-family: inherit;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 600;
-  padding: 8px 12px;
+  padding: 7px 11px;
   cursor: pointer;
   border-radius: 999px;
   transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
@@ -852,7 +852,7 @@ footer p {
 }
 
 /* ===== Affichage sur tablette et téléphone (media queries) ===== */
-@media (max-width: 920px) {
+@media (max-width: 1020px) {
   .header-interne {
     flex-direction: column;
     padding: 12px 16px;
@@ -871,7 +871,9 @@ footer p {
   nav {
     order: initial;
   }
+}
 
+@media (max-width: 920px) {
   .grille-points,
   .grille-contact,
   .grille-deux-colonnes,

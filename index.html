@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <!-- Lien vers la feuille de style -->
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 
@@ -31,12 +31,13 @@
         </button>
       </div>
 
-      <!-- nav : regroupe les 8 onglets du menu. data-onglet indique la section à afficher -->
+      <!-- nav : regroupe les onglets du menu. data-onglet indique la section à afficher -->
       <nav aria-label="Navigation principale">
         <button type="button" class="lien-menu" data-onglet="accueil">Accueil</button>
         <button type="button" class="lien-menu" data-onglet="cv">CV</button>
         <button type="button" class="lien-menu" data-onglet="parcours">Parcours</button>
         <button type="button" class="lien-menu" data-onglet="experiences">Stages</button>
+        <button type="button" class="lien-menu" data-onglet="projets">Projets</button>
         <button type="button" class="lien-menu" data-onglet="e5">E5</button>
         <button type="button" class="lien-menu" data-onglet="e6">E6</button>
         <button type="button" class="lien-menu" data-onglet="veille">Veille</button>
@@ -68,7 +69,7 @@
         </p>
         <div class="hero-actions">
           <button type="button" class="bouton" data-aller-onglet="cv">Consulter mon CV</button>
-          <button type="button" class="bouton bouton-secondaire" data-aller-onglet="parcours">Parcours &amp; projets</button>
+          <button type="button" class="bouton bouton-secondaire" data-aller-onglet="projets">Voir mes projets</button>
           <button type="button" class="bouton bouton-secondaire" data-aller-onglet="contact">Me contacter</button>
         </div>
       </div>
@@ -197,11 +198,71 @@
           </div>
         </article>
       </div>
+    </section>
 
-      <div class="entete-section marge-haut-grande">
-        <span class="etiquette">Réalisations personnelles</span>
-        <h2>Mes projets d'étude</h2>
-        <p class="intro-section">Aperçu de mes applications web réalisées en formation et hébergées sur GitHub Pages.</p>
+    <!-- ===== ONGLET STAGES ET ALTERNANCE ===== -->
+    <section id="experiences" class="onglet">
+      <div class="entete-section">
+        <span class="etiquette">Expériences</span>
+        <h2>Stages, alternance et parcours pro</h2>
+        <p class="intro-section">Ma recherche d'alternance actuelle et mes expériences professionnelles précédentes.</p>
+      </div>
+
+      <article class="carte mise-en-avant">
+        <div class="carte-entete">
+          <h3>Recherche d'alternance – BTS SIO option SISR</h3>
+          <span class="badge-statut-inline">Disponible immédiatement</span>
+        </div>
+        <p>
+          Je recherche une entreprise pour effectuer mon <strong>BTS SIO option SISR en alternance</strong>
+          sur des missions de support informatique, d'administration systèmes et réseaux ou de cybersécurité.
+        </p>
+      </article>
+
+      <article class="carte">
+        <div class="carte-entete">
+          <h3>Développeur Web (Stage de 3 mois) · KS Consulting</h3>
+          <span class="badge-date">2025</span>
+        </div>
+        <p><strong>Missions :</strong> Développement d'un site web permettant aux restaurants de gérer l'hygiène de leurs locaux ainsi que la rotation de leurs produits, réalisé en collaboration avec mon maître de stage.</p>
+        <p><strong>Outils :</strong> HTML, CSS, JavaScript, SQL.</p>
+        <p><strong>Compétences mobilisées :</strong> Travail en mode projet, développement web, gestion de base de données, communication professionnelle.</p>
+      </article>
+
+      <article class="carte">
+        <div class="carte-entete">
+          <h3>Employé polyvalent (CDD 6 mois) · Franprix</h3>
+          <span class="badge-date">Mars 2026 – Août 2026</span>
+        </div>
+        <p><strong>Missions :</strong> Tenue de caisse et encaissement, accueil et renseignement des clients, mise en rayon et gestion des rayons.</p>
+        <p><strong>Compétences mobilisées :</strong> Relation client, rigueur, gestion des priorités, travail en équipe.</p>
+      </article>
+
+      <article class="carte">
+        <div class="carte-entete">
+          <h3>Animateur périscolaire · Ville des Lilas</h3>
+          <span class="badge-date">2022 – 2023</span>
+        </div>
+        <p><strong>Missions :</strong> Organisation et encadrement de groupes, création d'activités, adaptation aux imprévus.</p>
+        <p><strong>Compétences mobilisées :</strong> Organisation, autonomie, pédagogie, réactivité.</p>
+      </article>
+
+      <article class="carte">
+        <div class="carte-entete">
+          <h3>Agent auxiliaire – Service courrier (CDD 1 mois) · DGFIP Paris</h3>
+          <span class="badge-date">Mai 2022</span>
+        </div>
+        <p><strong>Missions :</strong> Tri et dispatch du courrier vers les différents services.</p>
+        <p><strong>Compétences mobilisées :</strong> Rigueur, respect des procédures, discrétion professionnelle.</p>
+      </article>
+    </section>
+
+    <!-- ===== ONGLET PROJETS ===== -->
+    <section id="projets" class="onglet">
+      <div class="entete-section">
+        <span class="etiquette">Réalisations personnelles &amp; d'étude</span>
+        <h2>Mes projets</h2>
+        <p class="intro-section">Aperçu de mes applications web réalisées en formation et hébergées sur GitHub Pages. Cliquez sur un aperçu pour tester la démo.</p>
       </div>
 
       <!-- Carte projet intégrée 1 : Pokédex -->
@@ -282,63 +343,6 @@
             </a>
           </div>
         </div>
-      </article>
-    </section>
-
-    <!-- ===== ONGLET STAGES ET ALTERNANCE ===== -->
-    <section id="experiences" class="onglet">
-      <div class="entete-section">
-        <span class="etiquette">Expériences</span>
-        <h2>Stages, alternance et parcours pro</h2>
-        <p class="intro-section">Ma recherche d'alternance actuelle et mes expériences professionnelles précédentes.</p>
-      </div>
-
-      <article class="carte mise-en-avant">
-        <div class="carte-entete">
-          <h3>Recherche d'alternance – BTS SIO option SISR</h3>
-          <span class="badge-statut-inline">Disponible immédiatement</span>
-        </div>
-        <p>
-          Je recherche une entreprise pour effectuer mon <strong>BTS SIO option SISR en alternance</strong>
-          sur des missions de support informatique, d'administration systèmes et réseaux ou de cybersécurité.
-        </p>
-      </article>
-
-      <article class="carte">
-        <div class="carte-entete">
-          <h3>Développeur Web (Stage de 3 mois) · KS Consulting</h3>
-          <span class="badge-date">2025</span>
-        </div>
-        <p><strong>Missions :</strong> Développement d'un site web permettant aux restaurants de gérer l'hygiène de leurs locaux ainsi que la rotation de leurs produits, réalisé en collaboration avec mon maître de stage.</p>
-        <p><strong>Outils :</strong> HTML, CSS, JavaScript, SQL.</p>
-        <p><strong>Compétences mobilisées :</strong> Travail en mode projet, développement web, gestion de base de données, communication professionnelle.</p>
-      </article>
-
-      <article class="carte">
-        <div class="carte-entete">
-          <h3>Employé polyvalent (CDD 6 mois) · Franprix</h3>
-          <span class="badge-date">Mars 2026 – Août 2026</span>
-        </div>
-        <p><strong>Missions :</strong> Tenue de caisse et encaissement, accueil et renseignement des clients, mise en rayon et gestion des rayons.</p>
-        <p><strong>Compétences mobilisées :</strong> Relation client, rigueur, gestion des priorités, travail en équipe.</p>
-      </article>
-
-      <article class="carte">
-        <div class="carte-entete">
-          <h3>Animateur périscolaire · Ville des Lilas</h3>
-          <span class="badge-date">2022 – 2023</span>
-        </div>
-        <p><strong>Missions :</strong> Organisation et encadrement de groupes, création d'activités, adaptation aux imprévus.</p>
-        <p><strong>Compétences mobilisées :</strong> Organisation, autonomie, pédagogie, réactivité.</p>
-      </article>
-
-      <article class="carte">
-        <div class="carte-entete">
-          <h3>Agent auxiliaire – Service courrier (CDD 1 mois) · DGFIP Paris</h3>
-          <span class="badge-date">Mai 2022</span>
-        </div>
-        <p><strong>Missions :</strong> Tri et dispatch du courrier vers les différents services.</p>
-        <p><strong>Compétences mobilisées :</strong> Rigueur, respect des procédures, discrétion professionnelle.</p>
       </article>
     </section>
 
